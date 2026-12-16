@@ -6,10 +6,11 @@
 
 Duomachina is a technology company that researches, builds, and deploys software, infrastructure, intelligent systems, and emerging technologies for organizations operating in complex environments.
 
-[![Website](https://img.shields.io/badge/Website-pluggedspace.org-black?style=flat-square)](https://pluggedspace.org)
+[![Website](https://img.shields.io/badge/Website-pluggedspace.org-black?style=flat-square)](https://duomachina.com/products)
 [![Products](https://img.shields.io/badge/Products-explore-blue?style=flat-square)](https://pluggedspace.org/products)
-[![Research](https://img.shields.io/badge/Research-explore-blue?style=flat-square)](https://pluggedspace.org/research)
-[![Labs](https://img.shields.io/badge/Labs-explore-blue?style=flat-square)](https://pluggedspace.org/labs)
+[![Research](https://img.shields.io/badge/Research-explore-blue?style=flat-square)](https://duomachina.com/research)
+[![Labs](https://img.shields.io/badge/Labs-explore-blue?style=flat-square)](https://duomachina.com/labs)
+[![Consulting](https://duomachina.com/consulting)
 
 </div>
 
@@ -152,7 +153,7 @@ Our principles remain consistent regardless of the specific technology:
 | **Open Source** | Public software and infrastructure                 |
 | **Company**     | About Pluggedspace and how we operate              |
 
-**→ [pluggedspace.org](https://pluggedspace.org)**
+**→ [duomachina.com](https://duomachina.com)**
 
 ---
 
@@ -164,6 +165,6 @@ Our principles remain consistent regardless of the specific technology:
 
 *Technology for complex systems.*
 
-[Website](https://pluggedspace.org) · [Products](https://pluggedspace.org/products) · [Research](https://pluggedspace.org/research) · [Labs](https://pluggedspace.org/labs) · [Repositories](https://github.com/pluggedspace?tab=repositories)
+[Website](https://duomachina.com) · [Products](httpshttps://duomachina.com/products) · [Research](https://duomachina.com/research) · [Labs](https://duomachina.com/labs) · [Repositories](https://github.com/duo-machina?tab=repositories)
 
 </div>
