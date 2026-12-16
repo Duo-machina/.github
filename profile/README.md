@@ -6,11 +6,11 @@
 
 Duomachina is a technology company that researches, builds, and deploys software, infrastructure, intelligent systems, and emerging technologies for organizations operating in complex environments.
 
-[![Website](https://img.shields.io/badge/Website-pluggedspace.org-black?style=flat-square)](https://duomachina.com/products)
-[![Products](https://img.shields.io/badge/Products-explore-blue?style=flat-square)](https://pluggedspace.org/products)
+[![Website](https://img.shields.io/badge/Website-duomachina.com-black?style=flat-square)](https://duomachina.com/)
+[![Products](https://img.shields.io/badge/Products-explore-blue?style=flat-square)](https://duomachina.com/products)
 [![Research](https://img.shields.io/badge/Research-explore-blue?style=flat-square)](https://duomachina.com/research)
 [![Labs](https://img.shields.io/badge/Labs-explore-blue?style=flat-square)](https://duomachina.com/labs)
-[![Consulting](https://duomachina.com/consulting)
+[![Consulting](https://img.shields.io/badge/Research-explore-blue?style=flat-square)](https://duomachina.com/consulting)
 
 </div>
 
